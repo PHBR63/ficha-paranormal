@@ -25,6 +25,7 @@ export type Database = {
           performed_by: string
           target_user_id: string
         }
+        ComputedFields: never
         Insert: {
           action_type: string
           created_at?: string
@@ -56,6 +57,7 @@ export type Database = {
           name: string
           parent_id: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -103,6 +105,7 @@ export type Database = {
           tags: string[]
           uploaded_by: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           category?: string
@@ -157,6 +160,7 @@ export type Database = {
           operation_id: string
           request_hash: string
         }
+        ComputedFields: never
         Insert: {
           attack_event_id?: string | null
           author_id: string
@@ -219,6 +223,7 @@ export type Database = {
           turn_instance_id: string
           weapon_id: string
         }
+        ComputedFields: never
         Insert: {
           attack_event_id?: string | null
           attacker_id: string
@@ -299,9 +304,10 @@ export type Database = {
           created_at: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           target_character_id: string
         }
+        ComputedFields: never
         Insert: {
           attack_event_id: string
           author_id: string
@@ -309,7 +315,7 @@ export type Database = {
           created_at?: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           target_character_id: string
         }
         Update: {
@@ -319,7 +325,7 @@ export type Database = {
           created_at?: string
           operation_id?: string
           request_hash?: string
-          result?: Json
+          result?: NonNullable<Json>
           target_character_id?: string
         }
         Relationships: [
@@ -361,6 +367,7 @@ export type Database = {
           updated_at: string
           volume: number | null
         }
+        ComputedFields: never
         Insert: {
           audio_type?: string
           audio_url: string
@@ -410,6 +417,7 @@ export type Database = {
           updated_at: string
           updated_by: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           current_scene_id?: string | null
@@ -454,15 +462,16 @@ export type Database = {
           created_at: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           campaign_id: string
           created_at?: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
         }
         Update: {
           author_id?: string
@@ -470,7 +479,7 @@ export type Database = {
           created_at?: string
           operation_id?: string
           request_hash?: string
-          result?: Json
+          result?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -504,6 +513,7 @@ export type Database = {
           turn_instance_id: string
           weapon_id: string | null
         }
+        ComputedFields: never
         Insert: {
           actor_id: string
           attribute: string
@@ -576,16 +586,17 @@ export type Database = {
           last_scene_ended_at: string | null
           revision: number
           scene_number: number
-          state: Json
+          state: NonNullable<Json>
           turn_instance_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           last_scene_ended_at?: string | null
           revision?: number
           scene_number?: number
-          state?: Json
+          state?: NonNullable<Json>
           turn_instance_id?: string
           updated_at?: string
         }
@@ -594,7 +605,7 @@ export type Database = {
           last_scene_ended_at?: string | null
           revision?: number
           scene_number?: number
-          state?: Json
+          state?: NonNullable<Json>
           turn_instance_id?: string
           updated_at?: string
         }
@@ -619,6 +630,7 @@ export type Database = {
           started_at: string
           target_id: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           actor_id: string
@@ -685,6 +697,7 @@ export type Database = {
           updated_at: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           content?: string | null
@@ -734,6 +747,7 @@ export type Database = {
           max_uses: number | null
           uses: number
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -775,6 +789,7 @@ export type Database = {
           max_uses: number | null
           uses: number
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -823,6 +838,7 @@ export type Database = {
           updated_at: string
           width_cells: number | null
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -885,6 +901,7 @@ export type Database = {
           updated_at: string
           width_cells: number | null
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -937,9 +954,10 @@ export type Database = {
           created_at: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           source_event_id: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           campaign_id: string
@@ -947,7 +965,7 @@ export type Database = {
           created_at?: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           source_event_id: string
         }
         Update: {
@@ -957,7 +975,7 @@ export type Database = {
           created_at?: string
           operation_id?: string
           request_hash?: string
-          result?: Json
+          result?: NonNullable<Json>
           source_event_id?: string
         }
         Relationships: [
@@ -995,6 +1013,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           active_bonuses?: Json | null
           bonuses_updated_at?: string | null
@@ -1043,6 +1062,7 @@ export type Database = {
           role: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           active_bonuses?: Json | null
           bonuses_updated_at?: string | null
@@ -1092,6 +1112,7 @@ export type Database = {
           recipient_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           character_id?: string | null
@@ -1143,6 +1164,7 @@ export type Database = {
           recipient_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           character_id?: string | null
@@ -1195,6 +1217,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           content: string
@@ -1261,6 +1284,7 @@ export type Database = {
           resistances: Json | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           abilities?: Json | null
           attacks?: Json | null
@@ -1336,6 +1360,7 @@ export type Database = {
           session_id: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           character_id: string
@@ -1403,6 +1428,7 @@ export type Database = {
           operation_id: string
           scene_number: number
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           campaign_id: string
@@ -1446,6 +1472,7 @@ export type Database = {
           title: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           content?: string | null
@@ -1501,6 +1528,7 @@ export type Database = {
           summary: string | null
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -1551,6 +1579,7 @@ export type Database = {
           summary: string | null
           title: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -1597,9 +1626,10 @@ export type Database = {
           id: string
           master_volume: number | null
           name: string
-          tracks: Json
+          tracks: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -1609,7 +1639,7 @@ export type Database = {
           id?: string
           master_volume?: number | null
           name: string
-          tracks?: Json
+          tracks?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -1621,7 +1651,7 @@ export type Database = {
           id?: string
           master_volume?: number | null
           name?: string
-          tracks?: Json
+          tracks?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: [
@@ -1649,6 +1679,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           created_at?: string
@@ -1703,10 +1734,11 @@ export type Database = {
           id: string
           master_id: string
           name: string
-          settings: Json
+          settings: NonNullable<Json>
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cover_image_url?: string | null
           created_at?: string
@@ -1715,7 +1747,7 @@ export type Database = {
           id?: string
           master_id: string
           name: string
-          settings?: Json
+          settings?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1727,7 +1759,7 @@ export type Database = {
           id?: string
           master_id?: string
           name?: string
-          settings?: Json
+          settings?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1742,10 +1774,11 @@ export type Database = {
           id: string
           master_id: string
           name: string
-          settings: Json
+          settings: NonNullable<Json>
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cover_image_url?: string | null
           created_at?: string
@@ -1754,7 +1787,7 @@ export type Database = {
           id?: string
           master_id: string
           name: string
-          settings?: Json
+          settings?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1766,7 +1799,7 @@ export type Database = {
           id?: string
           master_id?: string
           name?: string
-          settings?: Json
+          settings?: NonNullable<Json>
           status?: string
           updated_at?: string
         }
@@ -1781,6 +1814,7 @@ export type Database = {
           reviewed_by: string
           signature: string
         }
+        ComputedFields: never
         Insert: {
           approved?: boolean
           character_id: string
@@ -1835,6 +1869,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           applied_at_round?: number | null
           applied_at_turn?: number | null
@@ -1923,10 +1958,11 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           campaign_id?: string | null
@@ -1936,7 +1972,7 @@ export type Database = {
           created_at?: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -1949,7 +1985,7 @@ export type Database = {
           created_at?: string
           id?: string
           operation_id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           request_hash?: string
           status?: string
         }
@@ -1969,6 +2005,7 @@ export type Database = {
           hidden_before: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           hidden_before?: string | null
@@ -1995,6 +2032,7 @@ export type Database = {
           operation_id: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           operation_id: string
@@ -2034,6 +2072,7 @@ export type Database = {
           old_value: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           change_type: string
           character_id: string
@@ -2075,6 +2114,7 @@ export type Database = {
           source: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           action_kind: string
           character_id: string
@@ -2115,6 +2155,7 @@ export type Database = {
           started_at: string
           turn_instance_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           character_id: string
@@ -2147,6 +2188,7 @@ export type Database = {
           operation_id: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           condition_id: string
@@ -2188,21 +2230,22 @@ export type Database = {
           reconciled_at: string | null
           sanity_loss_snapshot: Json | null
           saved_at: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           reconciled_at?: string | null
           sanity_loss_snapshot?: Json | null
           saved_at?: string
-          snapshot: Json
+          snapshot: NonNullable<Json>
         }
         Update: {
           character_id?: string
           reconciled_at?: string | null
           sanity_loss_snapshot?: Json | null
           saved_at?: string
-          snapshot?: Json
+          snapshot?: NonNullable<Json>
         }
         Relationships: []
       }
@@ -2212,15 +2255,16 @@ export type Database = {
           created_at: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           created_at?: string
           operation_id: string
           request_hash: string
-          result: Json
+          result: NonNullable<Json>
           user_id: string
         }
         Update: {
@@ -2228,7 +2272,7 @@ export type Database = {
           created_at?: string
           operation_id?: string
           request_hash?: string
-          result?: Json
+          result?: NonNullable<Json>
           user_id?: string
         }
         Relationships: [
@@ -2255,6 +2299,7 @@ export type Database = {
           turn_snapshot: Json | null
           used_at: string | null
         }
+        ComputedFields: never
         Insert: {
           granted_at?: string
           operation_id: string
@@ -2311,6 +2356,7 @@ export type Database = {
           reroll_event_id: string
           source_event_id: string
         }
+        ComputedFields: never
         Insert: {
           original_event_id: string
           reroll_event_id: string
@@ -2351,6 +2397,7 @@ export type Database = {
           character_id: string
           turn_number: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           character_id: string
@@ -2379,6 +2426,7 @@ export type Database = {
           source_name: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           created_at?: string
@@ -2418,6 +2466,7 @@ export type Database = {
           operation_id: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           ability: string
           character_id: string
@@ -2455,6 +2504,7 @@ export type Database = {
           effective_max: number
           loss: number
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           effective_max: number
@@ -2483,6 +2533,7 @@ export type Database = {
           operation_id: string
           turn_key: string | null
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           cost: number
@@ -2527,6 +2578,7 @@ export type Database = {
           status: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           choice_type: string
@@ -2576,6 +2628,7 @@ export type Database = {
           trigger_description: string
           trigger_operation_id: string | null
         }
+        ComputedFields: never
         Insert: {
           action_description: string
           campaign_id: string
@@ -2647,6 +2700,7 @@ export type Database = {
           scene_number: number
           target_character_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           cause: string
@@ -2707,6 +2761,7 @@ export type Database = {
           scene_number: number
           source_character_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           operation_id: string
@@ -2748,7 +2803,7 @@ export type Database = {
           character_id: string
           id: string
           is_restored: boolean
-          power_data: Json
+          power_data: NonNullable<Json>
           power_description: string | null
           power_element: string | null
           power_id: string
@@ -2758,11 +2813,12 @@ export type Database = {
           restored_at: string | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           id?: string
           is_restored?: boolean
-          power_data: Json
+          power_data: NonNullable<Json>
           power_description?: string | null
           power_element?: string | null
           power_id: string
@@ -2776,7 +2832,7 @@ export type Database = {
           character_id?: string
           id?: string
           is_restored?: boolean
-          power_data?: Json
+          power_data?: NonNullable<Json>
           power_description?: string | null
           power_element?: string | null
           power_id?: string
@@ -2810,6 +2866,7 @@ export type Database = {
           source_turn_instance_id: string | null
           target_character_id: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id?: string | null
           created_at?: string
@@ -2875,6 +2932,7 @@ export type Database = {
           target_character_id: string
           turn_key: string | null
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           created_at?: string
@@ -2922,6 +2980,7 @@ export type Database = {
           ritual_id: string
           source: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           known_before_blade?: boolean
@@ -2961,6 +3020,7 @@ export type Database = {
           cast_event_id: string
           scene_number: number
         }
+        ComputedFields: never
         Insert: {
           campaign_id: string
           cast_event_id: string
@@ -2997,6 +3057,7 @@ export type Database = {
           field: string
           scene_number: number
         }
+        ComputedFields: never
         Insert: {
           application_id: string
           campaign_id: string
@@ -3048,6 +3109,7 @@ export type Database = {
           round_number: number
           scene_number: number
         }
+        ComputedFields: never
         Insert: {
           attack_event_id: string
           campaign_id: string
@@ -3116,6 +3178,7 @@ export type Database = {
           turns_active: number | null
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           character_id: string
           circle?: number
@@ -3174,10 +3237,11 @@ export type Database = {
           rating: number | null
           rating_count: number
           tags: string[] | null
-          template_data: Json
+          template_data: NonNullable<Json>
           updated_at: string
           usage_count: number
         }
+        ComputedFields: never
         Insert: {
           author_id: string
           created_at?: string
@@ -3193,7 +3257,7 @@ export type Database = {
           rating?: number | null
           rating_count?: number
           tags?: string[] | null
-          template_data: Json
+          template_data: NonNullable<Json>
           updated_at?: string
           usage_count?: number
         }
@@ -3212,7 +3276,7 @@ export type Database = {
           rating?: number | null
           rating_count?: number
           tags?: string[] | null
-          template_data?: Json
+          template_data?: NonNullable<Json>
           updated_at?: string
           usage_count?: number
         }
@@ -3231,6 +3295,7 @@ export type Database = {
           source_key: string
           source_name: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id?: string | null
           character_id: string
@@ -3274,7 +3339,7 @@ export type Database = {
       }
       characters: {
         Row: {
-          abilities: Json
+          abilities: NonNullable<Json>
           activated_effects: Json | null
           active_buffs: Json | null
           active_conditional_bonuses: string[] | null
@@ -3287,10 +3352,10 @@ export type Database = {
           class_power_choices: Json | null
           class_track: string | null
           concept: string | null
-          conditions: Json
+          conditions: NonNullable<Json>
           created_at: string
           creation_data: Json | null
-          creation_review: Json
+          creation_review: NonNullable<Json>
           defense: number
           elemental_affinity: string | null
           gender: string | null
@@ -3299,7 +3364,7 @@ export type Database = {
           hp_max: number
           id: string
           intellect: number
-          inventory: Json
+          inventory: NonNullable<Json>
           movement: number
           name: string
           nex: number
@@ -3313,23 +3378,25 @@ export type Database = {
           personality: string | null
           photo_url: string | null
           player_name: string | null
-          powers: Json
+          powers: NonNullable<Json>
           presence: number
-          proficiencies: Json
-          rituals: Json
+          proficiencies: NonNullable<Json>
+          rituals: NonNullable<Json>
           san_current: number
           san_max: number
           skill_training_choices: Json | null
-          skills: Json
+          skills: NonNullable<Json>
           strength: number
           training_grade_choices: Json | null
           updated_at: string
           user_id: string
           versatility_track: Json | null
           vigor: number
+          character_has_martial_artist_v2: boolean | null
         }
+        ComputedFields: "character_has_martial_artist_v2"
         Insert: {
-          abilities?: Json
+          abilities?: NonNullable<Json>
           activated_effects?: Json | null
           active_buffs?: Json | null
           active_conditional_bonuses?: string[] | null
@@ -3342,10 +3409,10 @@ export type Database = {
           class_power_choices?: Json | null
           class_track?: string | null
           concept?: string | null
-          conditions?: Json
+          conditions?: NonNullable<Json>
           created_at?: string
           creation_data?: Json | null
-          creation_review?: Json
+          creation_review?: NonNullable<Json>
           defense?: number
           elemental_affinity?: string | null
           gender?: string | null
@@ -3354,7 +3421,7 @@ export type Database = {
           hp_max?: number
           id?: string
           intellect?: number
-          inventory?: Json
+          inventory?: NonNullable<Json>
           movement?: number
           name: string
           nex?: number
@@ -3368,14 +3435,14 @@ export type Database = {
           personality?: string | null
           photo_url?: string | null
           player_name?: string | null
-          powers?: Json
+          powers?: NonNullable<Json>
           presence?: number
-          proficiencies?: Json
-          rituals?: Json
+          proficiencies?: NonNullable<Json>
+          rituals?: NonNullable<Json>
           san_current?: number
           san_max?: number
           skill_training_choices?: Json | null
-          skills?: Json
+          skills?: NonNullable<Json>
           strength?: number
           training_grade_choices?: Json | null
           updated_at?: string
@@ -3384,7 +3451,7 @@ export type Database = {
           vigor?: number
         }
         Update: {
-          abilities?: Json
+          abilities?: NonNullable<Json>
           activated_effects?: Json | null
           active_buffs?: Json | null
           active_conditional_bonuses?: string[] | null
@@ -3397,10 +3464,10 @@ export type Database = {
           class_power_choices?: Json | null
           class_track?: string | null
           concept?: string | null
-          conditions?: Json
+          conditions?: NonNullable<Json>
           created_at?: string
           creation_data?: Json | null
-          creation_review?: Json
+          creation_review?: NonNullable<Json>
           defense?: number
           elemental_affinity?: string | null
           gender?: string | null
@@ -3409,7 +3476,7 @@ export type Database = {
           hp_max?: number
           id?: string
           intellect?: number
-          inventory?: Json
+          inventory?: NonNullable<Json>
           movement?: number
           name?: string
           nex?: number
@@ -3423,14 +3490,14 @@ export type Database = {
           personality?: string | null
           photo_url?: string | null
           player_name?: string | null
-          powers?: Json
+          powers?: NonNullable<Json>
           presence?: number
-          proficiencies?: Json
-          rituals?: Json
+          proficiencies?: NonNullable<Json>
+          rituals?: NonNullable<Json>
           san_current?: number
           san_max?: number
           skill_training_choices?: Json | null
-          skills?: Json
+          skills?: NonNullable<Json>
           strength?: number
           training_grade_choices?: Json | null
           updated_at?: string
@@ -3449,6 +3516,7 @@ export type Database = {
           explosion_id: string
           target_id: string
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           applied_event_id?: string | null
@@ -3511,6 +3579,7 @@ export type Database = {
           updated_at: string
           visibility: string
         }
+        ComputedFields: never
         Insert: {
           angle?: number | null
           border_color?: string | null
@@ -3571,10 +3640,11 @@ export type Database = {
           id: string
           map_id: string
           opacity: number
-          points: Json
+          points: NonNullable<Json>
           stroke_width: number
           tool: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -3582,7 +3652,7 @@ export type Database = {
           id?: string
           map_id: string
           opacity?: number
-          points?: Json
+          points?: NonNullable<Json>
           stroke_width?: number
           tool?: string
         }
@@ -3593,7 +3663,7 @@ export type Database = {
           id?: string
           map_id?: string
           opacity?: number
-          points?: Json
+          points?: NonNullable<Json>
           stroke_width?: number
           tool?: string
         }
@@ -3624,6 +3694,7 @@ export type Database = {
           x: number
           y: number
         }
+        ComputedFields: never
         Insert: {
           color?: string
           content?: string | null
@@ -3686,6 +3757,7 @@ export type Database = {
           x: number
           y: number
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -3743,6 +3815,7 @@ export type Database = {
           x: number
           y: number
         }
+        ComputedFields: never
         Insert: {
           character_id?: string | null
           conditions?: Json | null
@@ -3827,6 +3900,7 @@ export type Database = {
           x: number
           y: number
         }
+        ComputedFields: never
         Insert: {
           character_id?: string | null
           conditions?: Json | null
@@ -3899,6 +3973,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -3931,6 +4006,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           auth: string
           created_at?: string
@@ -3956,6 +4032,7 @@ export type Database = {
           minimum_cost: number
           ritual_id: string
         }
+        ComputedFields: never
         Insert: {
           minimum_cost: number
           ritual_id: string
@@ -3972,6 +4049,7 @@ export type Database = {
           caster_character_id: string
           sustained_id: string
         }
+        ComputedFields: never
         Insert: {
           cast_event_id: string
           caster_character_id: string
@@ -4012,6 +4090,7 @@ export type Database = {
           sustained_id: string
           turn_key: string
         }
+        ComputedFields: never
         Insert: {
           operation_id: string
           sustained_id: string
@@ -4047,6 +4126,7 @@ export type Database = {
           template_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           applied_at?: string
           character_id?: string | null
@@ -4087,6 +4167,7 @@ export type Database = {
           template_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           comment?: string | null
           created_at?: string
@@ -4120,6 +4201,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -4174,7 +4256,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4205,7 +4287,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4236,7 +4318,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4267,7 +4349,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4298,7 +4380,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4329,7 +4411,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4369,7 +4451,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4395,7 +4477,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4489,7 +4571,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4519,7 +4601,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4549,7 +4631,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4579,7 +4661,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4609,7 +4691,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4639,7 +4721,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4669,7 +4751,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4699,7 +4781,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4729,7 +4811,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4757,7 +4839,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4785,7 +4867,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -4796,9 +4878,17 @@ export type Database = {
           isSetofReturn: false
         }
       }
-      character_creation_catalog: { Args: never; Returns: Json }
+      character_creation_catalog: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       character_has_martial_artist_v2: {
-        Args: { p_character: Database["public"]["Tables"]["characters"]["Row"] }
+        Args: {
+          p_character: Omit<
+            Database["public"]["Tables"]["characters"]["Row"],
+            Database["public"]["Tables"]["characters"]["ComputedFields"]
+          >
+        }
         Returns: boolean
       }
       character_has_medical_kit: {
@@ -4807,7 +4897,10 @@ export type Database = {
       }
       character_maneuver_agility_allowed_v2: {
         Args: {
-          p_character: Database["public"]["Tables"]["characters"]["Row"]
+          p_character: Omit<
+            Database["public"]["Tables"]["characters"]["Row"],
+            Database["public"]["Tables"]["characters"]["ComputedFields"]
+          >
           p_weapon_id?: string
         }
         Returns: boolean
@@ -4975,7 +5068,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5005,7 +5098,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5035,7 +5128,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5065,7 +5158,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5095,7 +5188,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5125,7 +5218,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5154,7 +5247,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5183,7 +5276,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5213,7 +5306,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5243,7 +5336,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5269,7 +5362,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5295,7 +5388,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5321,7 +5414,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5347,7 +5440,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5373,7 +5466,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5399,7 +5492,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5425,7 +5518,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5451,7 +5544,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5477,7 +5570,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5503,7 +5596,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5529,7 +5622,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5555,7 +5648,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5581,7 +5674,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5609,7 +5702,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5636,7 +5729,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5663,7 +5756,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5689,7 +5782,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5715,7 +5808,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5741,7 +5834,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5767,7 +5860,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5793,7 +5886,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5819,7 +5912,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5845,7 +5938,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5871,7 +5964,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5897,7 +5990,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5923,7 +6016,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5949,7 +6042,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -5975,7 +6068,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6001,7 +6094,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6028,7 +6121,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6058,7 +6151,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6088,7 +6181,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6116,7 +6209,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6144,7 +6237,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6172,7 +6265,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6200,7 +6293,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6228,7 +6321,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6258,7 +6351,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6434,7 +6527,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6466,7 +6559,7 @@ export type Database = {
           last_scene_ended_at: string | null
           revision: number
           scene_number: number
-          state: Json
+          state: NonNullable<Json>
           turn_instance_id: string
           updated_at: string
         }[]
@@ -6489,7 +6582,7 @@ export type Database = {
           last_scene_ended_at: string | null
           revision: number
           scene_number: number
-          state: Json
+          state: NonNullable<Json>
           turn_instance_id: string
           updated_at: string
         }[]
@@ -6516,7 +6609,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6727,7 +6820,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }[]
@@ -6760,7 +6853,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }[]
@@ -6824,7 +6917,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6860,7 +6953,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6912,7 +7005,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6939,7 +7032,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6961,7 +7054,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -6989,7 +7082,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -7039,7 +7132,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -7115,7 +7208,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -7151,7 +7244,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -7162,11 +7255,17 @@ export type Database = {
           isSetofReturn: false
         }
       }
-      ritual_execution_catalog: { Args: never; Returns: Json }
+      ritual_execution_catalog: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       roll_maneuver_luta_v2: {
         Args: {
           p_attribute: string
-          p_character: Database["public"]["Tables"]["characters"]["Row"]
+          p_character: Omit<
+            Database["public"]["Tables"]["characters"]["Row"],
+            Database["public"]["Tables"]["characters"]["ComputedFields"]
+          >
           p_modifier: number
         }
         Returns: Json
@@ -7182,7 +7281,7 @@ export type Database = {
           last_scene_ended_at: string | null
           revision: number
           scene_number: number
-          state: Json
+          state: NonNullable<Json>
           turn_instance_id: string
           updated_at: string
         }[]
@@ -7204,7 +7303,7 @@ export type Database = {
           last_scene_ended_at: string | null
           revision: number
           scene_number: number
-          state: Json
+          state: NonNullable<Json>
           turn_instance_id: string
           updated_at: string
         }[]
@@ -7233,7 +7332,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
@@ -7260,7 +7359,7 @@ export type Database = {
           created_at: string
           id: string
           operation_id: string
-          payload: Json
+          payload: NonNullable<Json>
           request_hash: string
           status: string
         }
