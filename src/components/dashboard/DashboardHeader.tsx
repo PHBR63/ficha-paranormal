@@ -31,7 +31,7 @@ export function DashboardHeader({ displayName, hasLowStats }: DashboardHeaderPro
         <Link to="/" className="flex items-center gap-2 sm:gap-3 group">
           <LogoBox size="md" animate={hasLowStats} />
           <div>
-            <h1 className="font-display text-lg sm:text-xl tracking-wide text-foreground">LET'S ROLL</h1>
+            <h1 className="font-display text-lg sm:text-xl tracking-wide text-foreground">Universe Roll</h1>
             <p className="text-[9px] sm:text-[10px] text-primary tracking-[0.15em] sm:tracking-[0.2em] uppercase hidden sm:block">
               Central de Operações
             </p>

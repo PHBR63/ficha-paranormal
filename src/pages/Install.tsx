@@ -151,7 +151,7 @@ export default function Install() {
           </div>
           
           <h2 className="text-2xl font-display font-bold mb-2 text-[#F5F5F5]">
-            <DecryptedText text="Let's Roll no seu celular" speed={35} />
+            <DecryptedText text="Universe Roll no seu celular" speed={35} />
           </h2>
           <p className="text-[#808080]">
             Instale o app para uma experiência mais rápida e imersiva
@@ -194,7 +194,7 @@ export default function Install() {
               <div className="mb-4">
                 <h3 className="font-bold text-lg mb-1 text-[#F5F5F5]">Você está no App!</h3>
                 <p className="text-sm text-[#808080]">
-                  O Let's Roll está rodando em modo app
+                  O Universe Roll está rodando em modo app
                 </p>
               </div>
               
@@ -290,7 +290,7 @@ export default function Install() {
                 <p className="text-sm text-[#808080]">
                   {justInstalled 
                     ? 'Agora abra o app pela sua tela inicial!' 
-                    : "O Let's Roll está na sua tela inicial"
+                    : "O Universe Roll está na sua tela inicial"
                   }
                 </p>
               </div>

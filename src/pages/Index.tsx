@@ -1,5 +1,5 @@
 /**
- * Index - Landing Page Let's Roll
+ * Index - Landing Page Universe Roll
  * Design: Horror Investigativo - Ordem Paranormal
  * Estética: Documentos classificados da Ordo Realitas
  */
@@ -26,7 +26,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-[#0D0A0B] relative overflow-hidden">
       <SEO
-        title="LET'S ROLL — VTT de Ordem Paranormal RPG"
+        title="Universe Roll — VTT de Ordem Paranormal RPG"
         description="Mesa Virtual gratuita para Ordem Paranormal RPG v1.3: fichas automatizadas, rolagem de dados, rituais, combate e campanhas em tempo real."
         path="/"
       />
@@ -78,8 +78,8 @@ const Index = () => {
           <div className="flex items-center gap-2 sm:gap-3">
             <LogoBox size="md" />
             <div>
-              <h1 className="font-display text-xl sm:text-2xl tracking-wide text-[#F5F5F5]">LET'S ROLL — Ordem Paranormal VTT</h1>
-              <p className="text-[8px] sm:text-[10px] text-[#8B0000] tracking-[0.2em] sm:tracking-[0.3em] uppercase hidden sm:block">Mesa Virtual oficial fan-made</p>
+              <h1 className="font-display text-xl sm:text-2xl tracking-wide text-[#F5F5F5]">Universe Roll — Ordem Paranormal VTT</h1>
+              <p className="text-[8px] sm:text-[10px] text-[#8B0000] tracking-[0.2em] sm:tracking-[0.3em] uppercase hidden sm:block">Mesa Virtual — projeto de fã não oficial</p>
             </div>
           </div>
           
@@ -338,7 +338,7 @@ const Index = () => {
           </Link>
           
           <p className="text-[#808080] text-xs sm:text-sm">
-            © 2024 Let's Roll — Sistema não oficial para Ordem Paranormal RPG
+            © 2024 Universe Roll — Sistema não oficial para Ordem Paranormal RPG
           </p>
           <p className="text-[#505050] text-[10px] sm:text-xs mt-2">
             Desenvolvido por Muu Walkers • Ordem Paranormal é uma criação de Cellbit

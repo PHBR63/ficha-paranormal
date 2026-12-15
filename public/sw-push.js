@@ -5,7 +5,7 @@ self.addEventListener('push', function(event) {
   console.log('[SW] Push received:', event);
 
   let data = {
-    title: 'Let\'s Roll',
+    title: 'Universe Roll',
     body: 'Nova notificação',
     icon: '/pwa-192x192.png',
     badge: '/pwa-192x192.png',

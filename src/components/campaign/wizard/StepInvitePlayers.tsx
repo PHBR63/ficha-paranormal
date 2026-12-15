@@ -60,7 +60,7 @@ export function StepInvitePlayers({ formData, updateFormData }: StepInvitePlayer
     const message = encodeURIComponent(
       `🎲 Você foi convidado para a campanha "${formData.name}"!\n\n` +
       `Use o código: ${formData.inviteCode}\n\n` +
-      `Acesse o Let's Roll e entre na campanha!`
+      `Acesse o Universe Roll e entre na campanha!`
     );
     window.open(`https://wa.me/?text=${message}`, '_blank');
   };
@@ -189,7 +189,7 @@ export function StepInvitePlayers({ formData, updateFormData }: StepInvitePlayer
         <div className="ordo-panel p-4 bg-card">
           <p className="text-sm text-muted-foreground italic">
             "🎲 Você foi convidado para a campanha <strong>"{formData.name}"</strong>!<br />
-            Use o código <strong>{formData.inviteCode}</strong> para entrar no Let's Roll."
+            Use o código <strong>{formData.inviteCode}</strong> para entrar no Universe Roll."
           </p>
         </div>
       </div>
