@@ -38,7 +38,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden">
       <SEO
-        title="Dashboard do Agente — Universe Roll"
+        title="Dashboard do Agente — Let's Roll"
         description="Central de operações do agente: gerencie suas fichas de Ordem Paranormal, campanhas ativas e atividade recente em um só lugar."
         path="/dashboard"
       />

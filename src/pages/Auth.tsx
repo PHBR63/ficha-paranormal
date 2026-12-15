@@ -298,8 +298,8 @@ export default function Auth() {
   return (
     <div className="min-h-screen bg-background relative overflow-hidden flex items-center justify-center p-4">
       <SEO
-        title="Entrar ou criar conta — Universe Roll VTT"
-        description="Acesse o Universe Roll: faça login ou crie sua conta gratuita para jogar Ordem Paranormal RPG online com fichas digitais e mesa virtual."
+        title="Entrar ou criar conta — Let's Roll VTT"
+        description="Acesse o Let's Roll: faça login ou crie sua conta gratuita para jogar Ordem Paranormal RPG online com fichas digitais e mesa virtual."
         path="/auth"
       />
       {/* Background gradient - Dynamic */}

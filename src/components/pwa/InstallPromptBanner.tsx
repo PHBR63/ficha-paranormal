@@ -87,7 +87,7 @@ export function InstallPromptBanner() {
               {/* Content */}
               <div className="flex-1 min-w-0">
                 <h3 className="font-display text-sm text-[#F5F5F5] mb-1">
-                  Instale o Universe Roll
+                  Instale o Let's Roll
                 </h3>
                 <p className="text-xs text-[#808080] mb-3 leading-relaxed">
                   Acesso rápido direto da sua tela inicial, sem abrir o navegador.

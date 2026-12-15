@@ -1,4 +1,4 @@
-# Universe Roll — VTT para Ordem Paranormal RPG
+# Let's Roll — VTT para Ordem Paranormal RPG
 
 <div align="center">
 
@@ -10,9 +10,9 @@
 
 **Ficha digital, campanhas em tempo real e mapa tático em uma única plataforma.**
 
-[Acessar o Universe Roll](https://ficha-paranormal.lovable.app) · [Instalar como aplicativo](https://ficha-paranormal.lovable.app/install) · [Documentação técnica](#documentação-técnica)
+[Acessar o Let's Roll](https://ficha-paranormal.lovable.app) · [Instalar como aplicativo](https://ficha-paranormal.lovable.app/install) · [Documentação técnica](#documentação-técnica)
 
-<img src="docs/images/home.png" alt="Página inicial do Universe Roll com o título 'A Membrana está se rompendo' e os cinco elementos do Outro Lado" width="880" />
+<img src="docs/images/home.png" alt="Página inicial do Let's Roll com o título 'A Membrana está se rompendo' e os cinco elementos do Outro Lado" width="880" />
 
 </div>
 
@@ -20,12 +20,12 @@
 
 ## Sobre o projeto
 
-O **Universe Roll** é uma mesa virtual (VTT) para criar agentes, administrar fichas e conduzir campanhas de **Ordem Paranormal RPG**. A plataforma reúne automações de ficha, rolagens, combate, rituais, inventário, comunicação entre participantes e um mapa tático colaborativo.
+O **Let's Roll** é uma mesa virtual (VTT) para criar agentes, administrar fichas e conduzir campanhas de **Ordem Paranormal RPG**. A plataforma reúne automações de ficha, rolagens, combate, rituais, inventário, comunicação entre participantes e um mapa tático colaborativo.
 
 O projeto busca reduzir cálculos repetitivos sem retirar do mestre e dos jogadores o controle das decisões. As mecânicas implementadas são organizadas em torno do **Livro Base v1.3** e dos conteúdos oficiais cadastrados no sistema.
 
 > [!IMPORTANT]
-> Este é um projeto de fã não oficial. Ordem Paranormal e suas propriedades pertencem aos respectivos autores e detentores de direitos. O Universe Roll não substitui os livros oficiais.
+> Este é um projeto de fã não oficial. Ordem Paranormal e suas propriedades pertencem aos respectivos autores e detentores de direitos. O Let's Roll não substitui os livros oficiais.
 
 ---
 
@@ -64,7 +64,7 @@ O acesso é identificado por conta. Depois de entrar, a **Central de Operações
 
 | Acesso | Central de Operações |
 |---|---|
-| <img src="docs/images/acesso.png" alt="Tela de acesso restrito do Universe Roll" width="430" /> | <img src="docs/images/dashboard.png" alt="Central de Operações com contadores de agentes e campanhas" width="430" /> |
+| <img src="docs/images/acesso.png" alt="Tela de acesso restrito do Let's Roll" width="430" /> | <img src="docs/images/dashboard.png" alt="Central de Operações com contadores de agentes e campanhas" width="430" /> |
 
 1. **Crie sua conta** na página de acesso.
 2. **Crie seu primeiro agente** pelo assistente guiado.
@@ -72,7 +72,7 @@ O acesso é identificado por conta. Depois de entrar, a **Central de Operações
 
 ## Ficha de agente
 
-O coração do Universe Roll. A criação é um assistente passo a passo que valida cada escolha contra as regras oficiais — nada de ficha inválida por descuido.
+O coração do Let's Roll. A criação é um assistente passo a passo que valida cada escolha contra as regras oficiais — nada de ficha inválida por descuido.
 
 <div align="center">
 <img src="docs/images/criacao.png" alt="Assistente de criação de agente com o passo 'Conceito do Agente'" width="820" />
@@ -239,7 +239,7 @@ As rotas administrativas são protegidas por perfil de acesso e incluem:
 
 ## PWA e experiência mobile
 
-O Universe Roll pode ser instalado como aplicativo em navegadores compatíveis.
+O Let's Roll pode ser instalado como aplicativo em navegadores compatíveis.
 
 - manifesto PWA e ícones próprios;
 - atualização automática do service worker;
@@ -318,7 +318,7 @@ flowchart LR
 
 | Rota | Finalidade | Acesso |
 |---|---|---|
-| `/` | Apresentação do Universe Roll | Público |
+| `/` | Apresentação do Let's Roll | Público |
 | `/auth` | Entrar e criar conta | Público |
 | `/install` | Instalação da PWA | Público |
 | `/dashboard` | Visão geral de agentes e campanhas | Autenticado |
@@ -500,7 +500,7 @@ chore: realiza manutenção
 
 ## Aviso legal
 
-Universe Roll é um projeto de fã, gratuito e não oficial. **Ordem Paranormal RPG**, seus nomes, universo e materiais são propriedade de seus respectivos autores e detentores de direitos. Nenhum conteúdo deste repositório substitui a aquisição ou consulta dos materiais oficiais.
+Let's Roll é um projeto de fã, gratuito e não oficial. **Ordem Paranormal RPG**, seus nomes, universo e materiais são propriedade de seus respectivos autores e detentores de direitos. Nenhum conteúdo deste repositório substitui a aquisição ou consulta dos materiais oficiais.
 
 ---
 
@@ -508,6 +508,6 @@ Universe Roll é um projeto de fã, gratuito e não oficial. **Ordem Paranormal 
 
 **O Outro Lado espera.**
 
-[Abrir o Universe Roll](https://ficha-paranormal.lovable.app)
+[Abrir o Let's Roll](https://ficha-paranormal.lovable.app)
 
 </div>

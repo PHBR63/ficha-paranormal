@@ -1,5 +1,5 @@
 /**
- * Logo - Componente reutilizável do logo Universe Roll
+ * Logo - Componente reutilizável do logo Let's Roll
  * D20 com órbitas coloridas representando os elementos paranormais
  */
 
@@ -33,7 +33,7 @@ interface LogoProps {
 
 /**
  * Componente Logo reutilizável
- * Exibe o logo Universe Roll (d20 com órbitas) em diferentes tamanhos
+ * Exibe o logo Let's Roll (d20 com órbitas) em diferentes tamanhos
  */
 export function Logo({ 
   size = 'md', 
@@ -67,7 +67,7 @@ export function Logo({
       {/* Logo principal */}
       <img 
         src={logoSrc} 
-        alt="Universe Roll Logo"
+        alt="Let's Roll Logo" 
         className={cn(
           'relative z-10 object-contain select-none',
           animate && 'animate-pulse'
@@ -107,7 +107,7 @@ export function LogoBox({
     >
       <img 
         src={logoSrc} 
-        alt="Universe Roll Logo"
+        alt="Let's Roll Logo" 
         className={cn(
           'object-contain select-none',
           animate && 'animate-pulse'
@@ -156,7 +156,7 @@ export function LogoHero({
         {/* Logo central */}
         <img 
           src={logoSrc} 
-          alt="Universe Roll Logo"
+          alt="Let's Roll Logo" 
           className="relative z-10 object-contain select-none animate-pulse"
           style={{ 
             width: dimensions.img * 0.7, 
